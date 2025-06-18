@@ -14,6 +14,7 @@ Start with the [Azure Setup Guide](azure_setup_guide) if you're configuring the 
 - **[Local Development Setup](local_development_setup)** - Development environment configuration
 
 ### Deployment & Operations
+- **[CI/CD Pipeline Guide](cicd_pipeline)** - Compreshensive guide to our pipelines
 - **[Production Deployment Checklist](production_deployment_checklist)** - Comprehensive deployment and verification guide
 
 ### Troubleshooting & Support
